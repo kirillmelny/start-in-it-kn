@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поради для старту та посилання | Старт в IT • КН</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container nav">
+            <a href="index.html" class="logo">⚡ <span data-i18n="brand">Старт в IT • КН</span></a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="tips.html" class="active" data-i18n="nav_tips">Поради і ресурси</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про мене</a></li>
+                </ul>
+                <div class="controls">
+                    <button type="button" class="ctrl-btn" id="theme-toggle" title="Змінити тему">☀️ Світла</button>
+                    <button type="button" class="ctrl-btn" id="lang-toggle" title="Змінити мову">🌐 EN</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <div class="badge" data-i18n="tips_badge">Старт в IT на кафедрі комп'ютерних наук</div>
+                <h1 data-i18n="tips_title">Поради для початку <span>вивчення IT</span></h1>
+                <p data-i18n="tips_desc">
+                    Розбираємо типові міфи про вхід в ІТ, підбираємо практичну ідею для старту та ділимося
+                    корисними ресурсами і офіційними сайтами мов програмування.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2 class="section-title" data-i18n="myth_title">Міф vs Реальність (натисни на картку)</h2>
+                <p class="section-subtitle" data-i18n="myth_sub">
+                    Клікни по будь-якій картці, щоб перевернути її та подивитися реальний погляд на речі.
+                </p>
+
+                <div class="grid-2">
+                    <div class="myth-card" tabindex="0" role="button" aria-pressed="false">
+                        <div class="myth-inner">
+                            <div class="myth-face myth-front">
+                                <div>
+                                    <span class="myth-label" data-i18n="myth_label">Міф</span>
+                                    <h3 data-i18n="m1_front">«Треба вже до вступу знати кілька мов програмування»</h3>
+                                </div>
+                                <span class="myth-hint" data-i18n="flip_hint">Натисни, щоб перевернути →</span>
+                            </div>
+                            <div class="myth-face myth-back">
+                                <div>
+                                    <span class="myth-label" data-i18n="real_label">Реальність</span>
+                                    <p data-i18n="m1_back">
+                                        Набагато важливіше мати інтерес, терпіння і готовність розбиратися. Базові конструкції,
+                                        логіку та інструменти ти поступово засвоїш під час практики і навчання.
+                                    </p>
+                                </div>
+                                <span class="myth-hint" data-i18n="flip_back">Натисни ще раз, щоб повернути</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="myth-card" tabindex="0" role="button" aria-pressed="false">
+                        <div class="myth-inner">
+                            <div class="myth-face myth-front">
+                                <div>
+                                    <span class="myth-label" data-i18n="myth_label">Міф</span>
+                                    <h3 data-i18n="m2_front">«Якщо одразу не виходить код — значить, це не моє»</h3>
+                                </div>
+                                <span class="myth-hint" data-i18n="flip_hint">Натисни, щоб перевернути →</span>
+                            </div>
+                            <div class="myth-face myth-back">
+                                <div>
+                                    <span class="myth-label" data-i18n="real_label">Реальність</span>
+                                    <p data-i18n="m2_back">
+                                        Помилки в коді — це нормальна щоденна частина роботи будь-якого розробника.
+                                        Уміння прочитати помилку й перевірити гіпотезу приходить саме через практику.
+                                    </p>
+                                </div>
+                                <span class="myth-hint" data-i18n="flip_back">Натисни ще раз, щоб повернути</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="myth-card" tabindex="0" role="button" aria-pressed="false">
+                        <div class="myth-inner">
+                            <div class="myth-face myth-front">
+                                <div>
+                                    <span class="myth-label" data-i18n="myth_label">Міф</span>
+                                    <h3 data-i18n="m3_front">«Достатньо просто дивитися відео й конспектувати»</h3>
+                                </div>
+                                <span class="myth-hint" data-i18n="flip_hint">Натисни, щоб перевернути →</span>
+                            </div>
+                            <div class="myth-face myth-back">
+                                <div>
+                                    <span class="myth-label" data-i18n="real_label">Реальність</span>
+                                    <p data-i18n="m3_back">
+                                        Перегляд без написання коду створює ілюзію розуміння. Справжній прогрес починається
+                                        тоді, коли ти сам збираєш сторінку, скрипт або міні-проєкт і змінюєш логіку.
+                                    </p>
+                                </div>
+                                <span class="myth-hint" data-i18n="flip_back">Натисни ще раз, щоб повернути</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="myth-card" tabindex="0" role="button" aria-pressed="false">
+                        <div class="myth-inner">
+                            <div class="myth-face myth-front">
+                                <div>
+                                    <span class="myth-label" data-i18n="myth_label">Міф</span>
+                                    <h3 data-i18n="m4_front">«Навчальні проєкти нікому не потрібні»</h3>
+                                </div>
+                                <span class="myth-hint" data-i18n="flip_hint">Натисни, щоб перевернути →</span>
+                            </div>
+                            <div class="myth-face myth-back">
+                                <div>
+                                    <span class="myth-label" data-i18n="real_label">Реальність</span>
+                                    <p data-i18n="m4_back">
+                                        Акуратні навчальні роботи на GitHub показують твою дисципліну, уміння доводити
+                                        справи до результату і дають реальний досвід роботи з кодом.
+                                    </p>
+                                </div>
+                                <span class="myth-hint" data-i18n="flip_back">Натисни ще раз, щоб повернути</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2 class="section-title" data-i18n="gen_title">Генератор першого міні-проєкту</h2>
+                <p class="section-subtitle" data-i18n="gen_sub">
+                    Потрібен швидкий поштовх для практики? Натисни кнопку і отримай невелику ідею для розминки.
+                </p>
+
+                <div class="idea-panel">
+                    <div class="idea-controls">
+                        <button type="button" class="btn btn-primary" id="generate-idea-btn" data-i18n="gen_btn">
+                            🎲 Підкинути ідею для практики
+                        </button>
+                    </div>
+
+                    <div class="idea-result" id="idea-box">
+                        <h3>Картка улюблених інструментів або хобі</h3>
+                        <p>Зроби одну акуратну вебсторінку про тему, яка тобі цікава: додай заголовок, список причин, дві колонки з картками та стилізуй усе в темній або світлій гамі.</p>
+                        <div class="idea-stack">Фокус: HTML • CSS • Структура та візуал</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2 class="section-title" data-i18n="langs_title">Офіційні ресурси мов програмування</h2>
+                <p class="section-subtitle" data-i18n="langs_sub">
+                    Першоджерела та офіційна документація популярних мов, з якими перетинаються студенти-комп'ютерники.
+                </p>
+
+                <div class="grid-3">
+                    <a href="https://www.python.org/" target="_blank" rel="noopener noreferrer" class="card link-card">
+                        <div>
+                            <span class="link-category" data-i18n="cat_lang">Мова програмування</span>
+                            <h3>Python</h3>
+                            <p data-i18n="lang_py">Офіційний сайт мови Python: завантаження, релізи та документація.</p>
+                        </div>
+                        <span class="link-tag" data-i18n="link_site">Відкрити сайт →</span>
+                    </a>
+
+                    <a href="https://isocpp.org/" target="_blank" rel="noopener noreferrer" class="card link-card">
+                        <div>
+                            <span class="link-category" data-i18n="cat_lang">Мова програмування</span>
+                            <h3>C++ (Standard C++)</h3>
+                            <p data-i18n="lang_cpp">Офіційний портал спільноти та стандартів мови C++.</p>
+                        </div>
+                        <span class="link-tag" data-i18n="link_site">Відкрити сайт →</span>
+                    </a>
+
+                    <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noopener noreferrer" class="card link-card">
+                        <div>
+                            <span class="link-category" data-i18n="cat_lang">Мова програмування</span>
+                            <h3>C# (.NET)</h3>
+                            <p data-i18n="lang_cs">Офіційна документація та посібники з мови C# від Microsoft.</p>
+                        </div>
+                        <span class="link-tag" data-i18n="link_docs">Відкрити документацію →</span>
+                    </a>
+
+                    <a href="https://dev.java/" target="_blank" rel="noopener noreferrer" class="card link-card">
+                        <div>
+                            <span class="link-category" data-i18n="cat_lang">Мова програмування</span>
+                            <h3>Java</h3>
+                            <p data-i18n="lang_java">Офіційний навчальний портал і документація з розробки на Java.</p>
+                        </div>
+                        <span class="link-tag" data-i18n="link_site">Відкрити сайт →</span>
+                    </a>
+
+                    <a href="https://developer.mozilla.org/uk/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer" class="card link-card">
+                        <div>
+                            <span class="link-category" data-i18n="cat_lang">Веб та скрипти</span>
+                            <h3>JavaScript</h3>
+                            <p data-i18n="lang_js">Довідник і посібник з JavaScript для інтерактивних вебсторінок і додатків.</p>
+                        </div>
+                        <span class="link-tag" data-i18n="link_ref">Відкрити довідник →</span>
+                    </a>
+
+                    <a href="https://www.rust-lang.org/" target="_blank" rel="noopener noreferrer" class="card link-card">
+                        <div>
+                            <span class="link-category" data-i18n="cat_lang">Мова програмування</span>
+                            <h3>Rust</h3>
+                            <p data-i18n="lang_rust">Офіційний сайт мови Rust з фокусом на безпеку пам'яті та продуктивність.</p>
+                        </div>
+                        <span class="link-tag" data-i18n="link_site">Відкрити сайт →</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2 class="section-title" data-i18n="links_title">Корисні посилання та ресурси</h2>
+                <p class="section-subtitle" data-i18n="links_sub">
+                    Офіційні сторінки кафедри та факультету, документація, курси та майданчики для практики.
+                </p>
+
+                <div class="grid-3">
+                    <a href="https://kn.vntu.edu.ua/" target="_blank" rel="noopener noreferrer" class="card link-card">
+                        <div>
+                            <span class="link-category" data-i18n="cat_uni">Університет</span>
+                            <h3 data-i18n="l1_t">Кафедра комп'ютерних наук ВНТУ</h3>
+                            <p data-i18n="l1_p">Офіційна сторінка кафедри: освітні програми, викладачі та актуальна інформація.</p>
+                        </div>
+                        <span class="link-tag" data-i18n="link_go">Перейти на сайт →</span>
+                    </a>
+
+                    <a href="https://fiita.vntu.edu.ua/" target="_blank" rel="noopener noreferrer" class="card link-card">
+                        <div>
+                            <span class="link-category" data-i18n="cat_uni">Університет</span>
+                            <h3 data-i18n="l2_t">Факультет ІІТА ВНТУ</h3>
+                            <p data-i18n="l2_p">Інформація про факультет інтелектуальних інформаційних технологій та автоматизації.</p>
+                        </div>
+                        <span class="link-tag" data-i18n="link_portal">Перейти на портал →</span>
+                    </a>
+
+                    <a href="https://iq.vntu.edu.ua/departs/index.php?id=234&mode=persons" target="_blank" rel="noopener noreferrer" class="card link-card">
+                        <div>
+                            <span class="link-category" data-i18n="cat_uni">Університет</span>
+                            <h3 data-i18n="l3_t">JetIQ • Кафедра КН</h3>
+                            <p data-i18n="l3_p">Сторінка кафедри комп'ютерних наук у системі ВНТУ з переліком викладачів.</p>
+                        </div>
+                        <span class="link-tag" data-i18n="link_open">Відкрити сторінку →</span>
+                    </a>
+
+                    <a href="https://developer.mozilla.org/uk/" target="_blank" rel="noopener noreferrer" class="card link-card">
+                        <div>
+                            <span class="link-category" data-i18n="cat_docs">Документація</span>
+                            <h3>MDN Web Docs</h3>
+                            <p data-i18n="l4_p">Зрозумілий довідник з HTML, CSS та вебтехнологій із прикладами й поясненнями.</p>
+                        </div>
+                        <span class="link-tag" data-i18n="link_ref">Відкрити довідник →</span>
+                    </a>
+
+                    <a href="https://docs.python.org/3/" target="_blank" rel="noopener noreferrer" class="card link-card">
+                        <div>
+                            <span class="link-category" data-i18n="cat_docs">Документація</span>
+                            <h3 data-i18n="l5_t">Документація Python</h3>
+                            <p data-i18n="l5_p">Офіційний довідник із синтаксису, типів даних та стандартної бібліотеки Python.</p>
+                        </div>
+                        <span class="link-tag" data-i18n="link_docs">Відкрити документацію →</span>
+                    </a>
+
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="card link-card">
+                        <div>
+                            <span class="link-category" data-i18n="cat_tools">Інструменти</span>
+                            <h3>GitHub</h3>
+                            <p data-i18n="l6_p">Зберігання коду, контроль версій, спільна робота над проєктами та хостинг сайтів.</p>
+                        </div>
+                        <span class="link-tag" data-i18n="link_gh">Відкрити GitHub →</span>
+                    </a>
+
+                    <a href="https://cs50.harvard.edu/x/" target="_blank" rel="noopener noreferrer" class="card link-card">
+                        <div>
+                            <span class="link-category" data-i18n="cat_courses">Навчальні курси</span>
+                            <h3>Harvard CS50x</h3>
+                            <p data-i18n="l7_p">Відомий вступний курс з основ комп'ютерних наук, алгоритмів та програмування.</p>
+                        </div>
+                        <span class="link-tag" data-i18n="link_course">Переглянути курс →</span>
+                    </a>
+
+                    <a href="https://roadmap.sh/" target="_blank" rel="noopener noreferrer" class="card link-card">
+                        <div>
+                            <span class="link-category" data-i18n="cat_courses">Орієнтири в ІТ</span>
+                            <h3>roadmap.sh</h3>
+                            <p data-i18n="l8_p">Наочні дорожні карти різних напрямів розробки, щоб бачити, куди рухатися далі.</p>
+                        </div>
+                        <span class="link-tag" data-i18n="link_roadmaps">Відкрити дорожні карти →</span>
+                    </a>
+
+                    <a href="https://www.codewars.com/" target="_blank" rel="noopener noreferrer" class="card link-card">
+                        <div>
+                            <span class="link-category" data-i18n="cat_practice">Практика коду</span>
+                            <h3>Codewars</h3>
+                            <p data-i18n="l9_p">Короткі задачі на логіку та алгоритми для щоденної тренувальної практики.</p>
+                        </div>
+                        <span class="link-tag" data-i18n="link_practice">Почати практику →</span>
+                    </a>
+                </div>
+
+                <div class="actions mt-24">
+                    <a href="about.html" class="btn btn-secondary" data-i18n="btn_to_about">Дізнатися інформацію про автора →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p data-i18n="footer">«Старт в IT на кафедрі комп'ютерних наук» • Виконав: Мельник Кіріл, група 2КН-26б, ФІІТА ВНТУ.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

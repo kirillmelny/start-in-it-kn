@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про мене | Старт в IT • КН</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container nav">
+            <a href="index.html" class="logo">⚡ <span data-i18n="brand">Старт в IT • КН</span></a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="tips.html" data-i18n="nav_tips">Поради і ресурси</a></li>
+                    <li><a href="about.html" class="active" data-i18n="nav_about">Про мене</a></li>
+                </ul>
+                <div class="controls">
+                    <button type="button" class="ctrl-btn" id="theme-toggle" title="Змінити тему">☀️ Світла</button>
+                    <button type="button" class="ctrl-btn" id="lang-toggle" title="Змінити мову">🌐 EN</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <div class="badge" data-i18n="about_badge">Автор проєкту</div>
+                <h1 data-i18n="about_title">Мельник <span>Кіріл</span></h1>
+                <p data-i18n="about_sub">
+                    Студент спеціальності «Комп'ютерні науки», група 2КН-26б, Факультет ІІТА, ВНТУ.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="author-box">
+                    <div>
+                        <h3 data-i18n="about_h3_1">Про мій шлях у навчанні</h3>
+                        <p class="author-text" data-i18n="about_p1">
+                            Цей проєкт створено в межах дисципліни «Вступ до фаху» на тему «Старт в IT на кафедрі
+                            комп'ютерних наук». Мені хотілося показати цей шлях живо й по суті: коли берешся за задачу,
+                            розбираєшся в логіці та доводиш її до робочого результату.
+                        </p>
+                        <p class="author-text" data-i18n="about_p2">
+                            Окрім занять, постійно практикуюся самостійно, експериментую з кодом і поступово
+                            формурую власну базу навичок.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 data-i18n="about_h3_2">Інструменти та напрями</h3>
+                        <p class="author-note" data-i18n="about_note">
+                            Те, з чим уже працюю в навчанні та самостійній практиці:
+                        </p>
+                        <div class="skills-list">
+                            <span class="skill-pill">HTML / CSS</span>
+                            <span class="skill-pill">Python</span>
+                            <span class="skill-pill">Flask</span>
+                            <span class="skill-pill">ООП</span>
+                            <span class="skill-pill">Git / GitHub</span>
+                            <span class="skill-pill">Cisco Packet Tracer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <h2 class="section-title" data-i18n="cases_title">Навчальні кейси та практика</h2>
+                <p class="section-subtitle" data-i18n="cases_sub">
+                    Приклади практичних задач, з якими доводиться працювати під час навчання.
+                </p>
+
+                <div class="grid-3">
+                    <div class="card">
+                        <h3 data-i18n="c1_t">Вебсторінки та серверні форми</h3>
+                        <p data-i18n="c1_p">
+                            Верстка сторінок зі стилями, таблицями, списками та медіа, а також обробка даних форм
+                            на стороні сервера з використанням Python і Flask.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3 data-i18n="c2_t">Програмування, ООП та команда</h3>
+                        <p data-i18n="c2_p">
+                            Робота зі структурами даних, об'єктно-орієнтований підхід у Python та спільна розробка
+                            проєкту з використанням Git і GitHub.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3 data-i18n="c3_t">Мережеві конфігурації</h3>
+                        <p data-i18n="c3_p">
+                            Побудова, налаштування та перевірка мережевих топологій і зв'язності в середовищі
+                            Cisco Packet Tracer.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p data-i18n="footer">«Старт в IT на кафедрі комп'ютерних наук» • Виконав: Мельник Кіріл, група 2КН-26б, ФІІТА ВНТУ.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Старт в IT на кафедрі комп'ютерних наук | ФІІТА ВНТУ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container nav">
+            <a href="index.html" class="logo">⚡ <span data-i18n="brand">Старт в IT • КН</span></a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="tips.html" data-i18n="nav_tips">Поради і ресурси</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про мене</a></li>
+                </ul>
+                <div class="controls">
+                    <button type="button" class="ctrl-btn" id="theme-toggle" title="Змінити тему">☀️ Світла</button>
+                    <button type="button" class="ctrl-btn" id="lang-toggle" title="Змінити мову">🌐 EN</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="badge" data-i18n="hero_badge">ВНТУ • ФІІТА • Кафедра комп'ютерних наук</div>
+                <h1 data-i18n="hero_title">Старт в IT на <span>кафедрі комп'ютерних наук</span></h1>
+                <p data-i18n="hero_desc">
+                    «Комп'ютерні науки» — це спеціальність для тих, хто хоче не просто користуватися готовими
+                    інструментами, а розуміти логіку коду, роботу систем, мереж і створювати власні проєкти.
+                    У ВНТУ на ФІІТА цей старт поєднує фундаментальну базу та практичні завдання.
+                </p>
+                <div class="actions">
+                    <a href="#advantages" class="btn btn-primary" data-i18n="btn_advantages">Переваги КН</a>
+                    <a href="tips.html" class="btn btn-secondary" data-i18n="btn_tips">Поради для старту →</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="advantages">
+            <div class="container">
+                <h2 class="section-title" data-i18n="adv_title">Переваги навчання на кафедрі комп'ютерних наук</h2>
+                <p class="section-subtitle" data-i18n="adv_sub">
+                    Чому саме Комп'ютерні науки добре підходять для впевненого входу в ІТ-сферу.
+                </p>
+
+                <div class="grid-3">
+                    <div class="card">
+                        <h3 data-i18n="adv1_t">Фундамент, який не застаріває</h3>
+                        <p data-i18n="adv1_p">
+                            Розуміння алгоритмів, структур даних і логіки програм допомагає легше переходити між
+                            мовами та фреймворками, коли технології змінюються.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3 data-i18n="adv2_t">Практика з реальними задачами</h3>
+                        <p data-i18n="adv2_p">
+                            Лабораторні роботи, вебсторінки, обробка даних і міні-проєкти вчать доводити код до робочого
+                            стану, а не зупинятися на теорії.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3 data-i18n="adv3_t">Свобода у виборі напряму</h3>
+                        <p data-i18n="adv3_p">
+                            В ІТ багато ролей: веброзробка, бекенд, аналітика, мережі чи хмарні сервіси. Широка база
+                            допомагає знайти те, що справді подобається.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3 data-i18n="adv4_t">Командна робота та Git</h3>
+                        <p data-i18n="adv4_p">
+                            Спільні навчальні проєкти вчать ділити задачі, працювати з репозиторіями та домовлятися
+                            про структуру коду в команді.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3 data-i18n="adv5_t">Розвиток мислення</h3>
+                        <p data-i18n="adv5_p">
+                            Розбиття великої проблеми на дрібні кроки, пошук багів і читання документації прокачують
+                            навички, корисні далеко за межами однієї пари.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3 data-i18n="adv6_t">Портфоліо вже під час навчання</h3>
+                        <p data-i18n="adv6_p">
+                            Навіть навчальні проєкти та лабораторні роботи можна акуратно оформлювати й зберігати — це
+                            перші цеглини твого майбутнього портфоліо.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="terminal-section">
+            <div class="container">
+                <h2 class="section-title" data-i18n="term_title">Інтерактивний термінал kn-start</h2>
+                <p class="section-subtitle" data-i18n="term_sub">
+                    Натисни на команду, щоб швидко подивитися суть напряму, навчання у ВНТУ та перші кроки.
+                </p>
+
+                <div class="terminal-wrap">
+                    <div class="cmd-buttons">
+                        <button type="button" class="cmd-btn active" data-cmd="why_kn">why_kn</button>
+                        <button type="button" class="cmd-btn" data-cmd="vntu_fiita">vntu_fiita</button>
+                        <button type="button" class="cmd-btn" data-cmd="practice">practice</button>
+                        <button type="button" class="cmd-btn" data-cmd="first_step">first_step</button>
+                    </div>
+
+                    <div class="terminal-window">
+                        <div class="terminal-top">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                            <span>kn-shell — start-in-it</span>
+                        </div>
+                        <div class="terminal-body" id="terminal-output">
+                            <div class="term-prompt">$ why_kn</div>
+                            <div class="term-text">Комп'ютерні науки дають не лише знання конкретних інструментів, а й розуміння того, як працюють програми, алгоритми, мережі та дані загалом. Це сильна база для входу в різні сфери ІТ.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="actions mt-24">
+                    <a href="tips.html" class="btn btn-secondary" data-i18n="btn_to_tips">Перейти до порад і ресурсів →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p data-i18n="footer">«Старт в IT на кафедрі комп'ютерних наук» • Виконав: Мельник Кіріл, група 2КН-26б, ФІІТА ВНТУ.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
