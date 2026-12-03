@@ -93,10 +93,9 @@ main {
     margin: 0 auto;
 }
 
-/* Навігація */
+/* Статична навігація */
 header {
-    position: sticky;
-    top: 0;
+    position: static;
     z-index: 100;
     backdrop-filter: blur(14px);
     background: var(--bg-header);
